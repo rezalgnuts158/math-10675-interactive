@@ -55,3 +55,7 @@ Partial & multi-unit growth factors is available in lessons/partial-and-multi-un
 ## Module 4 Investigation 7
 
 Compound interest & the number e is available in lessons/compound-interest-and-e.html. Six stages connect periodic compounding, APY, the limiting sequence defining e, continuous-compounding formulas, doubling time, and fourteen practice problems. All thirty-four questions have individual feedback, and each stage has a reset. High-frequency calculations use log1p/expm1 to avoid cancellation. The source APY differences are recalculated and labeled in percentage points. M4I6 was supplied as a blank PDF, so the preparation section is an added teaching guide rather than attributed I6 content. Responses remain only in the open page and clear on reload.
+
+## Function transformations
+
+Function transformations is an original supplementary lesson in lessons/function-transformations.html. Six stages cover vertical and horizontal shifts, scales and reflections, combined transformations, domain and range, and sixteen practice questions. Five graph tools compare an asymmetric piecewise-linear parent and four familiar parent functions with their transformations. The input equation derives the corresponding-point rule, and the domain/range guide preserves endpoint inclusion under negative multipliers. Thirty-four checks have individual feedback; six page resets and a practice reset clear the current responses. No numbered source investigation is attributed. Responses remain only in the open page and clear on reload.
