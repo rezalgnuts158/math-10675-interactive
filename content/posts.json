@@ -1,5 +1,35 @@
 [
   {
+    "slug": "rational-functions",
+    "title": "Rational functions",
+    "date": "2026-11-30",
+    "module": "Functions",
+    "investigations": "Supplementary lesson",
+    "description": "Use factors, asymptotes and sign charts to sketch a rational function. An interactive mind map links each feature to a drawing decision.",
+    "lesson": "rational-functions.html",
+    "topics": [
+      "Asymptotes",
+      "Roots & holes",
+      "Sign charts",
+      "Graphing"
+    ],
+    "sections": [
+      {
+        "title": "Read the factors",
+        "text": "Find the domain, roots and holes. Probe both sides of a vertical asymptote."
+      },
+      {
+        "title": "Read the branches",
+        "text": "Compare both tails with their end model and build an interval sign chart."
+      },
+      {
+        "title": "Plan and draw",
+        "text": "Explore the mind map, sketch each branch and compare your drawing with the function."
+      }
+    ],
+    "sourceNote": "Original supplementary investigation for MATH 10675."
+  },
+  {
     "slug": "function-transformations",
     "title": "Function transformations",
     "date": "2026-11-10",

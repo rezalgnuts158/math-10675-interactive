@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rational functions · MATH 10675</title>
+<meta name="description" content="Use factors, asymptotes, signs, and an interactive mind map to sketch rational functions.">
+<style>
+:root{--ink:#183633;--muted:#546964;--green:#146b58;--orange:#a84623;--paper:#f7f5ee;--line:#d8e1da}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}header{background:#173d35;color:#fff;padding:46px max(24px,calc((100vw - 1120px)/2)) 38px}header p{max-width:700px;color:#d1e6db}h1{font:600 clamp(36px,5vw,60px)/1.08 Georgia,serif;margin:12px 0 18px}h2{font:500 34px/1.2 Georgia,serif;margin:10px 0 14px}h3{font-size:21px;margin:0 0 12px}p{margin:10px 0 18px}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;text-transform:uppercase}.tag{display:inline-block;border:1px solid #679285;border-radius:30px;padding:4px 13px;font-size:12px}nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;display:flex;justify-content:center;flex-wrap:wrap;padding:10px;gap:6px}button,select,input,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:9px;padding:10px 17px;background:white;color:var(--ink)}button:hover{background:#e9f2eb}button.active,button.primary{background:var(--green);color:white;border-color:var(--green)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #e6a843;outline-offset:3px}main{max-width:1168px;margin:auto;padding:34px 24px 65px}.intro{max-width:810px;color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:25px;margin:20px 0}.grid .card{margin:0}.note{border-left:4px solid var(--green);background:#eaf2ec;padding:16px 20px;margin:20px 0}.formula{font:500 clamp(23px,3vw,33px)/1.5 Georgia,serif}.small,small{font-size:14px;color:var(--muted)}label{cursor:pointer}input[type=checkbox],input[type=radio]{width:19px;height:19px;accent-color:var(--green);vertical-align:middle;margin-right:7px}input[type=range]{width:100%;accent-color:var(--green);margin:13px 0 19px}input[type=number],select,textarea{padding:9px 11px;border:1px solid #aebeb4;border-radius:7px;background:white;color:var(--ink);max-width:100%}input[type=number]{width:120px}textarea{width:100%;min-height:95px}.row{display:flex;gap:15px;flex-wrap:wrap;align-items:center}.candidate{padding:20px 0;border-bottom:1px solid var(--line)}.candidate:last-child{border:0}.choices{display:flex;gap:20px;flex-wrap:wrap;margin:10px 0}.reasons{background:#f4f6f2;padding:14px;border-radius:8px}.reasons label{display:block;margin:6px 0}.feedback{margin-top:12px;font-size:15px}.feedback:empty{display:none}.ok{color:#11604b}.wrong{color:#a33d22}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.stat{background:#f0f4ef;border-radius:10px;padding:15px}.stat b{display:block;font-size:25px}.stat span{font-size:13px}.chart{width:100%;display:block;min-height:180px}.chart text{font:14px system-ui;fill:var(--ink)}.legend{display:flex;gap:20px;font-size:14px;flex-wrap:wrap}.teal{color:var(--green)}.orange{color:var(--orange)}details{border-top:1px solid var(--line);padding:14px 0;margin-top:15px}summary{cursor:pointer;font-weight:600}.question{padding:16px 0;border-bottom:1px solid var(--line)}.question label{display:block;margin-bottom:10px}footer{font-size:13px;color:var(--muted);padding-top:35px}.pill{font-size:12px;color:var(--green);background:#eaf2ec;border-radius:20px;padding:4px 10px}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}[hidden]{display:none!important}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:24px 16px}header{padding:30px 22px}.card{padding:18px}nav button{font-size:13px;padding:8px 10px}.stats{gap:6px}.stat{padding:10px}.stat b{font-size:21px}.chart text{font-size:15px}}@media print{nav,button{display:none}section[hidden]{display:block!important}header{color:black;background:white}.card{break-inside:avoid}}
+
+.definition-box{background:#fff2bc;border:2px solid #d4ad35;border-radius:14px;padding:24px;margin:20px 0}.definition-box strong,.criteria-box strong{color:#000;font-weight:800}.definition-box p{font-size:21px;margin-bottom:12px}.criteria-box{background:#fff;padding:18px 22px;border:1px solid var(--line);border-radius:12px}.scenario{background:#f1f5f0;border-left:4px solid #698879;padding:16px 20px;margin:18px 0}.scenario h4{margin:0 0 8px;font-size:17px}.scenario p:last-child{margin-bottom:0}.variable-activity{margin:24px 0;padding-top:20px;border-top:1px solid var(--line)}.variable-activity label.write-label{display:block;font-weight:600;margin:14px 0 8px}.self-check label{display:block;margin:9px 0}.self-check{border:0;padding:0;margin:18px 0}.self-check legend{font-weight:700}
+
+
+main{max-width:1250px}.lesson-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start}.lesson-grid>.card{margin:0;min-width:0}.tool h2{font-size:28px}.tool label{display:block}.tool select{display:block;width:100%;margin:8px 0}.chart{height:auto;min-height:0;margin:16px 0}.chart text{font-size:15px}.controls{gap:8px}.controls button,.presets button{font-size:14px;padding:8px 10px}.controls label{flex:1;min-width:120px}.controls input{display:block;width:100%;margin:5px 0}.presets{gap:6px;margin:12px 0}.toggle{margin:12px 0;font-size:14px}.definition-box p{font-size:18px}.question{border:0;border-bottom:1px solid var(--line);margin:0;padding:20px 0;min-width:0}.question legend{font-weight:600;padding:0;float:left;width:100%;margin-bottom:12px}.question legend+.options{clear:both}.options label{display:flex;align-items:baseline;gap:7px;margin:10px 0;font-weight:400}.options input{flex-shrink:0}.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.practice{margin:0;min-width:0}.practice h3{font-size:19px}.steps{padding-left:24px}.steps li{margin:14px 0}.bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:25px 0}.stage{scroll-margin-top:145px}.formula{overflow-x:auto;font-size:26px}.table-wrap{overflow-x:auto}.table-wrap table{font-size:14px}td,th{padding:7px}.source-note{max-width:960px}button:disabled{opacity:.5;cursor:default}.metric{padding:12px;border:1px solid var(--line);border-radius:8px;margin:10px 0}.legend{font-size:12px;gap:8px}.note{overflow-wrap:anywhere}.graph-line{fill:none;stroke:var(--green);stroke-width:3}.grid-line{stroke:var(--line);stroke-width:1}.axis-line{stroke:var(--ink);stroke-width:1.5}.probe-line{stroke:var(--orange);stroke-width:3}.point{fill:var(--orange);stroke:var(--paper);stroke-width:1}.table-wrap .selected{background:#eaf2ec}html[data-theme=dark] .table-wrap .selected{background:#26392d}.mini-title{font-weight:700}hr{border:0;border-top:1px solid var(--line);margin:24px 0}@media(max-width:960px){.lesson-grid{grid-template-columns:1fr}.lesson-nav{position:static}.stage{scroll-margin-top:10px}.lesson-grid>.card{max-width:760px;width:100%;margin:auto}.chart{max-width:600px;margin:16px auto}}@media(max-width:650px){.practice-grid{grid-template-columns:1fr}.lesson-nav button{flex:1 1 26%}.formula{font-size:21px}.bottom{flex-wrap:wrap}.chart text{font-size:19px}.options label{gap:2px}.card h2{font-size:27px}}@media print{.lesson-grid{display:block}.stage[hidden]{display:block!important}.stage{break-before:page}.bottom{display:none}}
+main{max-width:1240px}header{padding:38px max(24px,calc((100vw - 1160px)/2));}header h1{font-size:clamp(34px,4.3vw,60px);line-height:1.12;max-width:1050px}header p{max-width:760px;margin-top:16px}.lesson-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;padding:12px max(20px,calc((100vw - 1200px)/2));}.lesson-nav button{font-size:13px;padding:11px 8px;white-space:normal}.stage-intro{display:flex;justify-content:space-between;align-items:center;gap:24px;margin:6px 0 24px}.stage-intro h2{font-size:32px;margin:5px 0 8px}.stage-intro p{margin:0;max-width:770px}.stage-intro .eyebrow{font-size:12px;letter-spacing:.1em;color:var(--green)}.stage-intro button{flex-shrink:0}.lesson-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:22px}.card{padding:26px}.tool h2,.card h2{font-size:27px;line-height:1.22}.question{padding:20px 0}.question>.row{margin-top:10px}.question input[type=number]{width:160px;max-width:100%}.question .feedback:empty{display:none}.factor-chain{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.factor-chain span{padding:8px;border:1px solid var(--line);border-radius:6px}.tool .scenario{margin:12px 0}.tool input[type=range]{width:100%}.note p{margin:10px 0}.small{line-height:1.6}details{margin:18px 0}summary{cursor:pointer;font-weight:650}.practice-grid{gap:18px}.practice h3{margin:0}.practice .question{border:0;padding-bottom:0}.bottom{border-top:1px solid var(--line);padding-top:24px}.lesson-toolbar a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}@media(max-width:960px){.lesson-grid{grid-template-columns:1fr}.stage-intro{max-width:760px;margin:8px auto 24px}.lesson-nav{position:static}.stage{scroll-margin-top:16px}}@media(max-width:650px){header{padding:30px 20px}.lesson-nav{grid-template-columns:repeat(3,minmax(0,1fr));padding:12px 16px}.stage-intro{display:block}.stage-intro h2{font-size:28px}.stage-intro button{margin-top:16px}.card{padding:20px}.controls label{min-width:100px}.lesson-grid{gap:18px}.practice-grid{grid-template-columns:1fr}}@media print{.stage-intro button{display:none}}
+main {max-width:1230px}.lesson-grid{align-items:start}.workbox,.map-detail{background:var(--paper);border:1px solid var(--line);border-radius:.65rem;padding:.85rem 1rem;margin:1rem 0}.stage h3{margin-top:1.3rem}.math-scroll,.table-wrap{overflow-x:auto;max-width:100%}.function-bar{display:flex;gap:1.2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 1rem}.function-bar{scroll-margin-top:78px}.function-bar label{min-width:0;max-width:100%;display:grid;gap:.3rem}.function-bar select{min-width:0;width:100%;max-width:100%}.function-bar .math-scroll{font-size:1.25rem;padding:7px}.table-wrap table{border-collapse:collapse;width:100%;font-size:.94rem}.table-wrap :is(th,td){padding:.5rem .65rem;text-align:center;border-bottom:1px solid var(--line)}.table-wrap th:first-child{text-align:left}.action-row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:.7rem 0}.action-row label{display:inline-flex;align-items:center;gap:.4rem}.action-row input[type=number]{width:5.2rem}.stage [hidden]{display:none!important}.question legend{font-weight:650}.formula-pair p{margin:.3rem 0}.feature{font-weight:650}.stage-intro{align-items:center}.map-root,.map-group h3,.map-leaf{border:1px solid var(--line);border-radius:.5rem;padding:.7rem .9rem}.map-tree{--branch:#78978d;margin-top:1rem}.map-root{width:fit-content;margin:auto;background:var(--green);color:var(--paper);font-weight:700;text-align:center}.map-groups{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;padding-top:26px}.map-groups:before{content:"";position:absolute;top:0;left:50%;height:13px;border-left:2px solid var(--branch)}.map-groups:after{content:"";position:absolute;left:calc(25% - .375rem);right:calc(25% - .375rem);top:12px;height:14px;border:2px solid var(--branch);border-bottom:0}.map-group h3{margin:0;text-align:center;font-size:1.05rem}.map-list{margin:0 0 0 1rem;padding:.55rem 0 0 1rem;border-left:2px solid var(--branch)}.map-leaf{position:relative;display:block;width:100%;text-align:left;line-height:1.3;margin:.5rem 0}.map-leaf:before{content:"";position:absolute;width:1rem;left:calc(-1rem - 2px);top:50%;border-top:2px solid var(--branch)}.map-leaf small{display:block;margin-top:.22rem}.map-leaf[aria-pressed=true]{outline:2px solid var(--green)}.map-detail{border-left:4px solid var(--green)}.map-detail h3{margin-top:.2rem}.sketch{display:block;width:100%;height:auto;touch-action:pan-y;background:var(--paper);border:1px solid var(--line);border-radius:.5rem}.sketch.drawing{touch-action:none;cursor:crosshair}.sketch text{fill:var(--ink);font:13px Georgia,serif}.sketch .grid{stroke:var(--line);stroke-width:.7}.sketch .axis{stroke:var(--ink);stroke-width:1.3}.student-ink{stroke:#427cce;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.key-row{display:flex;flex-wrap:wrap;gap:1rem;font-size:.87rem}.ink-key{border-bottom:3px solid #427cce}.curve-key{border-bottom:3px solid var(--green)}.asym-key{border-bottom:2px dashed var(--orange)}.lesson-nav{z-index:4}.question,.card{min-width:0}.readout{overflow-wrap:break-word}.sketch-controls{border:0;padding:0;margin:.65rem 0}.sketch-controls legend{font-weight:650}
+@media(max-width:600px){.map-groups{gap:.5rem}.map-list{margin-left:.35rem;padding-left:.45rem}.map-leaf{padding:.5rem;font-size:.9rem}.map-leaf:before{width:.45rem;left:calc(-.45rem - 2px)}.map-groups:after{left:calc(25% - .125rem);right:calc(25% - .125rem)}.function-bar{gap:.25rem}.lesson-grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><span class="eyebrow">MATH \(10675\) · Supplementary lesson</span><h1>Rational functions</h1><p>Use the factors of a quotient to decide where its graph breaks, where it meets the axes, and how to draw each branch.</p></header>
+<nav class="lesson-nav" id="steps" aria-label="Lesson sections"><button data-step="0">Factors & holes</button><button data-step="1">Vertical asymptotes</button><button data-step="2">End behavior</button><button data-step="3">Sign charts</button><button data-step="4">Mind map</button><button data-step="5">Graphing</button></nav><main>
+<div class="card function-bar"><label for="model">Investigation example<select id="model">
+<option value="bridge">One hole and one vertical asymptote</option><option value="repeat">Repeated root and two vertical asymptotes</option><option value="slant">A hole on the axis and a slant asymptote</option><option value="smooth">Crossing a horizontal asymptote</option><option value="poly">A quadratic end model</option></select></label><div id="current-rule" class="math-scroll" aria-live="polite"></div></div>
+<section class="stage" id="stage-0"><div class="stage-intro"><h2>Find the roots and the missing points</h2><button data-reset="0">Reset this page</button></div><div class="lesson-grid"><div class="card tool"><h2>Factor detective</h2><p>Start with the displayed example. Identify the inputs excluded by its original denominator. Then reduce the quotient and choose a factor to inspect.</p><div id="factor-rules" class="workbox formula-pair"></div><label for="factor">Inspect a real factor<select id="factor"></select></label><div id="factor-detail" class="note" aria-live="polite"></div><details><summary>Show intercepts and holes</summary><div id="features"></div></details></div><div class="card"><h2>Keep the original domain</h2><div class="definition-box"><strong>A rational function is a quotient of polynomials</strong> \(f(x)=P(x)/Q(x)\). Its domain consists of the real inputs for which \(Q(x)\ne0\).</div><p>At an input \(c\), compare the number of copies of \((x-c)\) in the numerator and denominator. Cancel common copies and keep the original restrictions.</p><ul><li>A remaining numerator zero at an allowed input gives an x-intercept \((c,0)\).</li><li>If the denominator originally vanished and all its copies cancel at \(c\), evaluate the reduced rule there. This finite limit gives a <strong>removable discontinuity</strong>. Draw an open circle at \((c,y_{\rm reduced})\).</li><li>If any denominator copies remain at \(c\), draw a vertical asymptote there.</li></ul><p>Find the y-intercept by evaluating \(f(0)\) whenever zero belongs to the original domain.</p><h3>Practice</h3><fieldset data-question="holeY" class="question"><legend>For \(f(x)=\frac{(x-1)(x+2)}{(x-1)(x-2)}\), what is the y-coordinate of the hole?</legend><label for="holeY" class="small">Numerical answer</label><input type="number" step="any" id="holeY"><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset><fieldset data-question="axisHole" class="question"><legend>For \(g(x)=(x-2)^2/(x-2)\), what belongs at \((2,0)\)?</legend><div class="options"><label><input type="radio" name="axisHole" value="0"><span>A filled x-intercept</span></label><label><input type="radio" name="axisHole" value="1"><span>An open circle</span></label><label><input type="radio" name="axisHole" value="2"><span>A vertical asymptote</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset></div></div></section>
+<section class="stage" id="stage-1" hidden><div class="stage-intro"><h2>Approach a forbidden input</h2><button data-reset="1">Reset this page</button></div><div class="lesson-grid"><div class="card tool"><h2>Approach from either side</h2><div id="pole-tool"><label for="pole">Vertical asymptote<select id="pole"></select></label><label for="distance">Distance from the asymptote</label><input id="distance" type="range" min="1" max="5" value="1" step="1"><div id="pole-readout" aria-live="polite"></div></div><p id="no-pole" class="note" hidden>The reduced denominator has no real zero. This example is continuous at every real input.</p></div><div class="card"><h2>Read the one-sided limits</h2><p>If the reduced denominator has a zero at \(c\) and the reduced numerator is nonzero there, \(x=c\) is a vertical asymptote. Approach it with \(x=c-d\) and \(x=c+d\) for smaller positive distances \(d\).</p><div class="definition-box">An odd denominator multiplicity sends the two sides toward opposite infinities. An even multiplicity sends them toward the same infinity. The other factors determine the signs.</div><p>For \(1/(x-2)\), inputs just left of \(2\) give negative outputs. Inputs just right give positive outputs. Squaring the denominator makes both sides positive.</p><h3>Practice</h3><fieldset data-question="partial" class="question"><legend>For \(p(x)=(x+1)/(x+1)^3\), what happens at \(x=-1\)?</legend><div class="options"><label><input type="radio" name="partial" value="0"><span>A hole</span></label><label><input type="radio" name="partial" value="1"><span>A root</span></label><label><input type="radio" name="partial" value="2"><span>A vertical asymptote</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset><fieldset data-question="left" class="question"><legend>As \(x\to3^-\), where does \(-2/(x-3)\) go?</legend><div class="options"><label><input type="radio" name="left" value="0"><span>\(+\infty\)</span></label><label><input type="radio" name="left" value="1"><span>\(-\infty\)</span></label><label><input type="radio" name="left" value="2"><span>Zero</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset></div></div></section>
+<section class="stage" id="stage-2" hidden><div class="stage-intro"><h2>Follow both ends of the graph</h2><button data-reset="2">Reset this page</button></div><div class="lesson-grid"><div class="card tool"><h2>Compare the two tails</h2><p>Increase the size of the input. Compare the output with its end model at equal distances to the left and right.</p><label for="far">Magnitude of the test inputs</label><input type="range" id="far" min="1" max="4" step="1" value="1"><div id="end-readout" aria-live="polite"></div></div><div class="card"><h2>Compare degrees, then divide</h2><p>Let \(m\) and \(n\) be the degrees of the reduced numerator and denominator. The leading terms describe the tails.</p><ul><li>\(m&lt;n\) gives horizontal asymptote \(y=0\).</li><li>\(m=n\) gives horizontal asymptote \(y=L\), where \(L\) is the ratio of the leading coefficients.</li><li>\(m=n+1\) gives a linear quotient and a slant asymptote.</li><li>\(m&gt;n+1\) gives a polynomial quotient of higher degree.</li></ul><div class="definition-box">Division writes \(f(x)=S(x)+R(x)/Q(x)\) on its domain, with \(\deg R&lt;\deg Q\) for a nonzero remainder. The vertical difference \(f(x)-S(x)\) approaches zero in both directions.</div><p>Read each tail from \(S(x)\). Where the remainder term is positive, the curve lies above the model. A zero remainder at an allowed input puts the curve on the model.</p><h3>Practice</h3><fieldset data-question="ha" class="question"><legend>For \(f(x)=(6x^2+1)/(3x^2-4)\), enter the height of the horizontal asymptote.</legend><label for="ha" class="small">Numerical answer</label><input type="number" step="any" id="ha"><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset><fieldset data-question="sloped" class="question"><legend>Which line describes the tails of \((x^2+1)/(x-1)\)?</legend><div class="options"><label><input type="radio" name="sloped" value="0"><span>\(y=1\)</span></label><label><input type="radio" name="sloped" value="1"><span>\(y=x+1\)</span></label><label><input type="radio" name="sloped" value="2"><span>\(y=x-1\)</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset><fieldset data-question="crossHA" class="question"><legend>For \(f(x)=x/(x^2+1)\), where does the graph cross its horizontal asymptote? Enter the input.</legend><label for="crossHA" class="small">Numerical answer</label><input type="number" step="any" id="crossHA"><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset></div></div></section>
+<section class="stage" id="stage-3" hidden><div class="stage-intro"><h2>Determine the sign on each interval</h2><button data-reset="3">Reset this page</button></div><div class="lesson-grid"><div class="card tool"><h2>Build the sign chart</h2><p>Use the roots and all excluded inputs to divide the number line. Predict the sign of the function on each open interval.</p><div id="sign-work"></div><button id="check-signs">Check interval signs</button><div id="sign-feedback" role="status"></div><details id="factor-chart"><summary>Show the factor-by-factor sign chart</summary><div id="sign-table" class="table-wrap"></div></details></div><div class="card"><h2>Test one point per interval</h2><ol><li>Order all roots and excluded inputs from left to right. Each becomes a boundary.</li><li>Choose one test input strictly inside each interval. Multiply the numerator factor signs and divide by the denominator factor signs.</li><li>Mark the curve above the x-axis on positive intervals and below on negative intervals. Check boundaries separately for equality and domain restrictions.</li></ol><div class="definition-box">An odd remaining power of a linear factor changes sign across its zero. An even power keeps the same sign. At a hole, inspect the reduced rule on both sides.</div><h3>Practice</h3><fieldset data-question="even" class="question"><legend>At \(x=1\), how does the graph of \((x-1)^2/(x+2)\) meet the axis?</legend><div class="options"><label><input type="radio" name="even" value="0"><span>It crosses</span></label><label><input type="radio" name="even" value="1"><span>It touches and turns back</span></label><label><input type="radio" name="even" value="2"><span>It has a hole</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset><fieldset data-question="ineq" class="question"><legend>Where is \((x+2)/(x-2)\) negative?</legend><div class="options"><label><input type="radio" name="ineq" value="0"><span>\((-\infty,-2)\)</span></label><label><input type="radio" name="ineq" value="1"><span>\((-2,2)\)</span></label><label><input type="radio" name="ineq" value="2"><span>\((2,\infty)\)</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset><fieldset data-question="skip" class="question"><legend>For \((x^2-1)/(x-1)&gt;0\), which set is the solution?</legend><div class="options"><label><input type="radio" name="skip" value="0"><span>\((-1,\infty)\)</span></label><label><input type="radio" name="skip" value="1"><span>\((-\infty,-1)\)</span></label><label><input type="radio" name="skip" value="2"><span>\((-1,1)\cup(1,\infty)\)</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset></div></div></section>
+<section class="stage" id="stage-4" hidden><div class="stage-intro"><h2>From a formula to a sketch</h2><button data-reset="4">Reset this page</button></div><div class="lesson-grid"><div class="card tool"><h2>Choose a branch of the mind map</h2><p>Follow a connection from the formula to a sketching instruction. Select any box at the end of a branch to apply it to this example.</p><div class="map-tree"><div class="map-root">Rational function&nbsp; \(P(x)/Q(x)\)</div><div class="map-groups" id="map-groups"></div></div></div><div class="card"><div id="map-detail" class="map-detail" aria-live="polite"></div><h3>Carry these decisions into your sketch</h3><div id="sketch-plan"></div><button data-jump="5" class="primary">Use this plan to graph →</button></div></div></section>
+<section class="stage" id="stage-5" hidden><div class="stage-intro"><h2>Sketch one branch at a time</h2><button data-reset="5">Reset this page</button></div><div class="lesson-grid"><div class="card tool"><h2>Graphing workspace</h2><p>Turn on the features you need. Sketch each branch separately, then reveal the function to compare.</p><fieldset class="sketch-controls"><legend>Graph layers</legend><div class="action-row"><label><input type="checkbox" id="guides" checked>Asymptotes and end model</label><label><input type="checkbox" id="points" checked>Intercepts and holes</label><label><input type="checkbox" id="solution">Reveal function</label></div></fieldset><div class="action-row"><button id="pen" aria-pressed="false">Draw on graph</button><button id="undo">Undo branch</button><button id="clear-ink">Clear sketch</button></div><svg id="graph" class="chart sketch" viewBox="0 0 580 390" role="img" aria-label="Cartesian graph with axes, optional features, sketch and solution curve"></svg><div class="key-row"><span class="ink-key">Your sketch</span><span class="asym-key">Asymptotes / end model</span><span class="curve-key">Function</span></div><p id="ink-status" class="small" role="status"></p><details id="keyboard-sketch"><summary>Sketch by entering coordinates</summary><p>Enter points from left to right along a branch. Start a new branch at each break.</p><div class="action-row"><label>\(x\)<input id="ink-x" type="number" step="any" min="-8" max="8"></label><label>\(y\)<input id="ink-y" type="number" step="any" min="-8" max="8"></label><button id="add-point">Add point</button><button id="new-branch">Start new branch</button></div></details></div><div class="card"><h2>Work from boundaries to branches</h2><ol><li>Place the intercepts and open circles. Draw the vertical asymptotes and the end model with dashed lines.</li><li>Read the sign chart to decide which side of the x-axis each branch occupies.</li><li>Use the one-sided limits to aim each branch near its poles. Use the end model to aim its far end.</li><li>Evaluate extra points to refine the shape. Leave a gap at every excluded input.</li></ol><details><summary>Review the plan for this function</summary><div id="final-plan"></div></details><div class="workbox"><label for="probe">Check an input on your sketch</label><input type="range" min="-8" max="8" step=".25" value="0" id="probe"><p id="probe-read" aria-live="polite"></p></div><h3>Practice</h3><fieldset data-question="sketchBreak" class="question"><legend>When sketching \((x+2)/((x-1)(x+2))\), which mark belongs at \(x=-2\)?</legend><div class="options"><label><input type="radio" name="sketchBreak" value="0"><span>Open circle at \((-2,-1/3)\)</span></label><label><input type="radio" name="sketchBreak" value="1"><span>Filled point at \((-2,0)\)</span></label><label><input type="radio" name="sketchBreak" value="2"><span>Vertical asymptote</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset><fieldset data-question="sideGraph" class="question"><legend>For \((x+1)/(x-2)\), which description fits the branch on \((2,\infty)\)?</legend><div class="options"><label><input type="radio" name="sideGraph" value="0"><span>Below the axis, approaching zero</span></label><label><input type="radio" name="sideGraph" value="1"><span>Above the horizontal asymptote, approaching it from above</span></label><label><input type="radio" name="sideGraph" value="2"><span>Crossing the axis at the pole</span></label></div><button class="check" type="button">Check</button><p class="feedback" role="status"></p></fieldset></div></div></section>
+<div class="bottom"><button id="prev">← Previous</button><span id="progress" role="status"></span><button id="next" class="primary">Next →</button></div>
+</main><script>const questions = {"holeY": {"answer": -3, "why": "At the excluded input \\(1\\), the reduced rule gives \\((1+2)/(1-2)=-3\\)."}, "axisHole": {"answer": 1, "why": "The original denominator excludes \\(2\\). The reduced rule \\(x-2\\) approaches zero there."}, "partial": {"answer": 2, "why": "Two denominator copies remain, so \\(p(x)=1/(x+1)^2\\) on its domain. Both sides rise."}, "left": {"answer": 0, "why": "A negative number divided by a negative number close to zero gives a large positive value."}, "ha": {"answer": 2, "why": "The degrees agree, and \\(6/3=2\\)."}, "sloped": {"answer": 1, "why": "Division gives \\(x+1+2/(x-1)\\)."}, "crossHA": {"answer": 0, "why": "The horizontal asymptote is \\(y=0\\), and the numerator changes sign at the allowed input \\(0\\)."}, "even": {"answer": 1, "why": "The numerator has even multiplicity and the denominator is positive nearby."}, "ineq": {"answer": 1, "why": "Between the root and the pole, the numerator is positive and the denominator is negative."}, "skip": {"answer": 2, "why": "The reduced expression \\(x+1\\) is positive for \\(x&gt;-1\\). The original domain excludes \\(1\\)."}, "sketchBreak": {"answer": 0, "why": "The reduced rule gives \\(1/(-2-1)=-1/3\\) at the excluded input."}, "sideGraph": {"answer": 1, "why": "Write \\(1+3/(x-2)\\). It rises without bound near the pole and approaches \\(1\\) from above as \\(x\\to+\\infty\\)."}};
+(() => {
+'use strict';
+const byId = id => document.getElementById(id);
+const math = s => '\\(' + String(s).replaceAll('<','&lt;').replaceAll('>','&gt;') + '\\)';
+const raw = String.raw;
+const models = {
+  bridge: {original:raw`\frac{(x+2)(x-1)}{(x-1)(x-2)}`, reduced:raw`\frac{x+2}{x-2}`, factors:[[-2,1,0],[1,1,1],[2,0,1]], degrees:[1,1], end:'1', model:x=>1, gap:x=>4/(x-2), division:raw`1+\frac{4}{x-2}`, reminder:'The equal leading coefficients give a horizontal asymptote at height one.'},
+  repeat: {original:raw`\frac{(x-1)^2}{(x+2)^2(x-3)}`, reduced:raw`\frac{(x-1)^2}{(x+2)^2(x-3)}`, factors:[[-2,0,2],[1,2,0],[3,0,1]], degrees:[2,3], end:'0', model:x=>0, reminder:'The denominator has one extra degree. Both tails approach the x-axis.'},
+  slant: {original:raw`\frac{(x-1)^2(x+2)}{(x-1)(x+1)}`, reduced:raw`\frac{(x-1)(x+2)}{x+1}`, factors:[[-2,1,0],[-1,0,1],[1,2,1]], degrees:[2,1], end:'x', model:x=>x, gap:x=>-2/(x+1), division:raw`x-\frac{2}{x+1}`, reminder:'The quotient is linear. The slant asymptote rises to the right.'},
+  smooth: {original:raw`\frac{x}{x^2+1}`, reduced:raw`\frac{x}{x^2+1}`, factors:[[0,1,0]], positive:{tex:'x^2+1',side:'denominator',fn:x=>x*x+1}, degrees:[1,2], end:'0', model:x=>0, reminder:'The denominator grows faster than the numerator. The curve crosses its horizontal asymptote at the origin.'},
+  poly: {original:raw`\frac{x^3+1}{x-1}`, reduced:raw`\frac{(x+1)(x^2-x+1)}{x-1}`, factors:[[-1,1,0],[1,0,1]], positive:{tex:'x^2-x+1',side:'numerator',fn:x=>x*x-x+1}, degrees:[3,1], end:'x^2+x+1', model:x=>x*x+x+1, gap:x=>2/(x-1), division:raw`x^2+x+1+\frac{2}{x-1}`, reminder:'Division gives an upward-opening quadratic. The function approaches that parabola on both tails.'}
+};
+const valueReduced = (m,x) => {
+  let value=1;
+  for(const [c,n,d] of m.factors) if(n!==d) value *= (x-c)**(n-d);
+  if(m.positive) value *= m.positive.fn(x)**(m.positive.side==='numerator'?1:-1);
+  return value;
+};
+const number = x => Number.isInteger(x)?String(x):String(Number(x.toPrecision(6)));
+const factorName = c => c===0?'x':('x'+(c<0?'+':'-')+Math.abs(c));
+const atPoint = (c,y) => '('+c+','+number(y)+')';
+const interval = (a,b) => '('+(Number.isFinite(a)?a:'-\\infty')+','+(Number.isFinite(b)?b:'\\infty')+')';
+const poleList = m => m.factors.filter(([,n,d])=>d>n);
+const holeList = m => m.factors.filter(([,n,d])=>d>0 && n>=d);
+const rootList = m => m.factors.filter(([,n,d])=>n>0 && d===0);
+const excluded = (m,x) => m.factors.some(([c,,d])=>d>0 && x===c);
+const listMath = (items,empty) => items.length?items.map(math).join(', '):empty;
+const infinity = v => v<0?'-\\infty':'+\\infty';
+function intervals(m){
+  const boundaries=[-Infinity,...m.factors.map(row=>row[0]),Infinity];
+  return boundaries.slice(1).map((right,i)=>{
+    const left=boundaries[i];
+    const x=!Number.isFinite(left)?right-1:!Number.isFinite(right)?left+1:(left+right)/2;
+    return {left,right,x,y:valueReduced(m,x)};
+  });
+}
+function table(headers,rows){
+  return '<div class="table-wrap"><table><thead><tr>'+headers.map(s=>'<th scope="col">'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((s,j)=>j?'<td>'+s+'</td>':'<th scope="row">'+s+'</th>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+let stage=0;
+let model=models.bridge;
+function roots(m){return listMath(rootList(m).map(([c])=>atPoint(c,0)),'No real roots');}
+function holes(m){return listMath(holeList(m).map(([c])=>atPoint(c,valueReduced(m,c))),'No holes');}
+function yIntercept(m){return excluded(m,0)?'The y-axis lies outside the domain.':math(atPoint(0,valueReduced(m,0)));}
+function domain(m){
+  const cuts=m.factors.filter(([,n,d])=>d>0).map(([c])=>c);
+  return math(cuts.length?'D=\\mathbb{R}\\setminus\\{'+cuts.join(',')+'\\}':'D=\\mathbb{R}');
+}
+function factors(){
+  byId('factor-rules').innerHTML='<p>Reduced rule &nbsp;'+math('f(x)='+model.reduced)+'</p><p>Original domain &nbsp;'+domain(model)+'</p>';
+  byId('factor').innerHTML=model.factors.map(([c])=>'<option value="'+c+'">'+factorName(c)+'</option>').join('');
+  factorDetail();
+  byId('features').innerHTML='<p>Roots on the graph &nbsp;'+roots(model)+'</p><p>Holes &nbsp;'+holes(model)+'</p><p>Vertical intercept &nbsp;'+yIntercept(model)+'</p>';
+}
+function factorDetail(){
+  const c=Number(byId('factor').value),[,n,d]=model.factors.find(row=>row[0]===c);
+  const outcome=d>n?'The reduced denominator retains '+math(d-n)+' copies. Draw the vertical asymptote '+math('x='+c)+'.':d?'Every denominator copy at this input cancels. The original domain excludes '+math(c)+'. Draw an open circle at '+math(atPoint(c,valueReduced(model,c)))+'.':'The reduced numerator vanishes at this allowed input. Draw the root '+math(atPoint(c,0))+'.';
+  byId('factor-detail').innerHTML='<p>At '+math('x='+c)+', the numerator contains '+math(n)+(n===1?' copy':' copies')+' of the factor and the denominator contains '+math(d)+'.</p><p>'+outcome+'</p>';
+}
+function configurePoles(){
+  const poles=poleList(model);
+  byId('pole-tool').hidden=!poles.length;
+  byId('no-pole').hidden=Boolean(poles.length);
+  byId('pole').innerHTML=poles.map(([c])=>'<option value="'+c+'">x = '+c+'</option>').join('');
+  if(poles.length) poleDetail();
+}
+function poleDetail(){
+  const c=Number(byId('pole').value),distance=10**(-Number(byId('distance').value));
+  const side=(x,direction)=>[direction,math(number(x)),math(number(valueReduced(model,x)))];
+  byId('pole-readout').innerHTML='<p>Distance &nbsp;'+math('d='+number(distance))+'</p>'+table(['Approach',math('x'),math('f(x)')+' (rounded)'],[side(c-distance,'From the left'),side(c+distance,'From the right')])+'<p>'+math('\\lim_{x\\to '+c+'^-}f(x)='+infinity(valueReduced(model,c-distance)))+'&emsp;'+math('\\lim_{x\\to '+c+'^+}f(x)='+infinity(valueReduced(model,c+distance)))+'</p>';
+}
+function endDetail(){
+  const r=10**Number(byId('far').value);
+  const rows=[-r,r].map(x=>{const gap=model.gap?model.gap(x):valueReduced(model,x);return [math(x),math(Number((model.model(x)+gap).toFixed(8))),math(model.model(x)),math(Number(gap.toFixed(8)))];});
+  const [m,n]=model.degrees;
+  const trends=m<=n?[model.end,model.end]:m-n===1?['-\\infty','+\\infty']:['+\\infty','+\\infty'];
+  byId('end-readout').innerHTML='<p>Degrees &nbsp;'+math('m='+m+',\\ n='+n)+'</p><p>'+model.reminder+'</p><div class="note">'+math(model.division?'f(x)='+model.division:'S(x)='+model.end)+'</div><p>End model &nbsp;'+math('S(x)='+model.end)+'</p>'+table([math('x'),math('f(x)'),math('S(x)'),math('f(x)-S(x)')],rows)+'<p class="small">The table rounds each column independently.</p><p>'+math('x\\to-\\infty:\\ f(x)\\to'+trends[0])+'<br>'+math('x\\to+\\infty:\\ f(x)\\to'+trends[1])+'</p>';
+}
+function signChart(){
+  const parts=intervals(model);
+  byId('sign-work').innerHTML=table(['Interval','Test input','Your sign'],parts.map(({left,right,x},i)=>[math(interval(left,right)),math(x),'<select aria-label="Sign on interval '+(i+1)+'" data-sign="'+i+'"><option value="">Choose</option><option value="1">Positive (+)</option><option value="-1">Negative (−)</option></select>']));
+  byId('sign-feedback').textContent='';
+  byId('factor-chart').open=false;
+  const sign=v=>math(v>0?'+':'-');
+  const rows=model.factors.filter(([,n,d])=>n!==d).map(([c,n,d])=>{
+    const power=Math.abs(n-d),term=power===1?factorName(c):'('+factorName(c)+')^{'+power+'}';
+    return [math(term)+(n>d?' (top)':' (bottom)'),...parts.map(({x})=>sign((x-c)**power))];
+  });
+  if(model.positive) rows.push([math(model.positive.tex)+' ('+model.positive.side+')',...parts.map(()=>math('+'))]);
+  rows.push([math('f(x)'),...parts.map(({y})=>sign(y))]);
+  byId('sign-table').innerHTML=table(['Reduced factor',...parts.map(({left,right})=>math(interval(left,right)))],rows);
+}
+function checkSigns(){
+  const values=intervals(model),selects=Array.from(document.querySelectorAll('[data-sign]'));
+  const results=selects.map((s,i)=>{
+    if(!s.value) return 'Choose a sign on '+math(interval(values[i].left,values[i].right))+'.';
+    if(Number(s.value)===Math.sign(values[i].y))return '';
+    return 'Recheck '+math(interval(values[i].left,values[i].right))+' using '+math('f('+values[i].x+')\\approx'+number(values[i].y))+'.';
+  }).filter(Boolean);
+  byId('sign-feedback').innerHTML=results.length?results.map(s=>'<p>'+s+'</p>').join(''):'Correct. Every interval has the right sign.';
+}
+const branches=[
+  ['Original denominator','Exclude inputs','Solve '+math('Q(x)=0')+' before canceling. Keep each excluded input as a boundary.',m=>domain(m)],
+  ['Common factors','Locate holes','At each excluded input, compare factor counts. When every denominator copy there cancels, evaluate the reduced rule to place an open circle.',m=>'Open circles &nbsp;'+holes(m)],
+  ['Reduced numerator','Place intercepts','Set the reduced numerator equal to zero and keep allowed inputs. Evaluate the original function at zero when it is defined.',m=>'x-intercepts &nbsp;'+roots(m)+'<br>y-intercept &nbsp;'+yIntercept(m)],
+  ['Denominator powers','Aim near poles','Draw a vertical line at each remaining denominator zero. Its multiplicity and the neighboring factor signs tell you where each side goes.',m=>poleList(m).map(([c])=>math('x='+c)+' &nbsp; left '+math(infinity(valueReduced(m,c-.01)))+', right '+math(infinity(valueReduced(m,c+.01)))).join('<br>')||'No vertical asymptotes.'],
+  ['Leading terms / division','Aim the tails','Compare degrees and divide when necessary. Sketch the end model and use the remainder to place the tails above or below it.',m=>math('y='+m.end)+'<br>'+m.reminder],
+  ['Factor signs','Position the branches','Test one input in each open interval. A positive output puts the branch above the x-axis, and a negative output puts it below.',m=>intervals(m).map(({left,right,y})=>math(interval(left,right))+' &nbsp;'+(y>0?'above':'below')).join('<br>')]
+];
+function mapBranch(index){
+  const [name,action,rule,apply]=branches[index];
+  document.querySelectorAll('[data-branch]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.branch)===index)));
+  byId('map-detail').innerHTML='<h2>'+name+'</h2><h3>'+action+'</h3><p>'+rule+'</p><p>'+apply(model)+'</p>';
+}
+function plan(){
+  return '<ul>'+[1,2,3,4,5].map(i=>'<li><strong>'+branches[i][1]+'</strong><br>'+branches[i][3](model)+'</li>').join('')+'</ul>';
+}
+byId('map-groups').innerHTML=['Points and breaks','Branch behavior'].map((name,group)=>'<div class="map-group"><h3>'+name+'</h3><div class="map-list">'+branches.slice(group*3,group*3+3).map(([title,action],j)=>'<button class="map-leaf" data-branch="'+(group*3+j)+'"><strong>'+title+'</strong><small>'+action+'</small></button>').join('')+'</div></div>').join('');
+document.querySelectorAll('[data-branch]').forEach(b=>b.onclick=()=>mapBranch(Number(b.dataset.branch)));
+
+
+const graph=byId('graph');
+const X=x=>47+(x+8)*31.5;
+const Y=y=>345-(y+8)*19.5;
+let strokes=[], drawMode=false, activePointer=null, coordinateStroke=null;
+function curvePath(fn,cuts){
+  const edges=[-8,...cuts.filter(x=>x>-8&&x<8),8].sort((a,b)=>a-b);
+  return edges.slice(1).map((right,i)=>{
+    const left=edges[i], steps=Math.max(20,Math.ceil((right-left)*65));
+    const points=[];
+    for(let j=0;j<=steps;j++){
+      const fraction=j===0?.000001:j===steps?.999999:j/steps;
+      const x=left+fraction*(right-left), y=Math.max(-10,Math.min(10,fn(x)));
+      points.push((j?'L':'M')+X(x).toFixed(2)+' '+Y(y).toFixed(2));
+    }
+    return points.join(' ');
+  }).join(' ');
+}
+const path=(d,color,dash='')=>'<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-dasharray="'+dash+'"/>';
+const marker=(x,y,hole)=>'<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="'+(hole?5:3.5)+'" stroke="var(--green)" stroke-width="2" fill="'+(hole?'var(--paper)':'var(--green)')+'"/>';
+function ink(){
+  byId('student-lines').innerHTML=strokes.map(points=>points.length===1?'<circle cx="'+X(points[0][0])+'" cy="'+Y(points[0][1])+'" r="2.4" fill="#427cce"/>':'<path class="student-ink" d="'+points.map(([x,y],i)=>(i?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1)).join(' ')+'"/>').join('');
+  byId('undo').disabled=byId('clear-ink').disabled=!strokes.length;
+}
+function graphView(){
+  const elements=['<defs><clipPath id="plot-window"><rect x="47" y="33" width="504" height="312"/></clipPath></defs>'];
+  for(let t=-8;t<=8;t++){
+    elements.push('<path class="'+(t?'grid':'axis')+'" d="M'+X(t)+' 33V345 M47 '+Y(t)+'H551"/>');
+    if(t%2===0){
+      elements.push('<text x="'+X(t)+'" y="364" text-anchor="middle">'+math(t)+'</text>');
+      elements.push('<text x="39" y="'+(Y(t)+4)+'" text-anchor="end">'+math(t)+'</text>');
+    }
+  }
+  elements.push('<text x="554" y="'+(Y(0)-8)+'">'+math('x')+'</text><text x="'+(X(0)+7)+'" y="25">'+math('y')+'</text><g clip-path="url(#plot-window)">');
+  if(byId('guides').checked){
+    elements.push(path(curvePath(model.model,[]),'var(--orange)','7 5'));
+    poleList(model).forEach(([c])=>elements.push(path('M'+X(c)+' 33V345','var(--orange)','7 5')));
+  }
+  if(byId('solution').checked)elements.push(path(curvePath(x=>valueReduced(model,x),model.factors.filter(([,n,d])=>d>0).map(([c])=>c)),'var(--green)'));
+  elements.push('<g id="student-lines"></g>');
+  if(byId('points').checked){
+    rootList(model).forEach(([c])=>elements.push(marker(c,0,false)));
+    if(!excluded(model,0))elements.push(marker(0,valueReduced(model,0),false));
+  }
+  if(byId('points').checked||byId('solution').checked)holeList(model).forEach(([c])=>elements.push(marker(c,valueReduced(model,c),true)));
+  elements.push('</g>');
+  graph.innerHTML=elements.join('');
+  ink();
+}
+function updateProbe(){
+  const x=Number(byId('probe').value);
+  byId('probe-read').innerHTML=excluded(model,x)?math('x='+x)+' is excluded from the original domain.':math('f('+x+')\\approx'+number(valueReduced(model,x)));
+}
+function endDrawing(){activePointer=null;coordinateStroke=null;}
+function setPen(on){
+  drawMode=on;endDrawing();graph.classList.toggle('drawing',on);
+  byId('pen').setAttribute('aria-pressed',String(on));
+  byId('pen').textContent=on?'Finish drawing':'Draw on graph';
+  byId('ink-status').textContent=on?'Drag to draw one branch. Lift to begin another.':'Use Draw on graph or enter coordinates below.';
+}
+function graphCoordinate(event){
+  const point=new DOMPoint(event.clientX,event.clientY).matrixTransform(graph.getScreenCTM().inverse());
+  return [(point.x-47)/31.5-8,(345-point.y)/19.5-8];
+}
+const inWindow=p=>p.every(n=>Number.isFinite(n)&&Math.abs(n)<=8);
+graph.onpointerdown=e=>{
+  if(!drawMode||activePointer!==null||e.button!==0)return;
+  const p=graphCoordinate(e);
+  if(!inWindow(p))return;
+  coordinateStroke=null;activePointer=e.pointerId;
+  graph.setPointerCapture(e.pointerId);strokes.push([p]);ink();
+};
+graph.onpointermove=e=>{
+  if(activePointer!==e.pointerId)return;
+  const p=graphCoordinate(e);
+  if(!inWindow(p)){activePointer=null;return;}
+  strokes.at(-1).push(p);ink();
+};
+graph.onpointerup=graph.onpointercancel=graph.onlostpointercapture=()=>{activePointer=null;};
+byId('pen').onclick=()=>setPen(!drawMode);
+byId('new-branch').onclick=()=>{coordinateStroke=null;byId('ink-status').textContent='The next point will start a new branch.';};
+byId('add-point').onclick=()=>{
+  const inputs=[byId('ink-x'),byId('ink-y')],p=inputs.map(input=>input.valueAsNumber);
+  if(!inWindow(p)){byId('ink-status').innerHTML='Enter both coordinates between '+math(-8)+' and '+math(8)+'.';return;}
+  if(!coordinateStroke){coordinateStroke=[];strokes.push(coordinateStroke);}
+  coordinateStroke.push(p);ink();byId('ink-status').innerHTML='Added '+math(atPoint(...p))+'.';
+};
+byId('undo').onclick=()=>{endDrawing();strokes.pop();ink();byId('ink-status').textContent='Last branch removed.';};
+byId('clear-ink').onclick=()=>{endDrawing();strokes=[];ink();byId('ink-status').textContent='Sketch cleared.';};
+for(const id of ['points','guides','solution'])byId(id).onchange=graphView;
+byId('probe').oninput=updateProbe;
+function resetGraph(){
+  strokes=[];setPen(false);
+  for(const id of ['guides','points','solution'])byId(id).checked=byId(id).defaultChecked;
+  byId('ink-x').value=byId('ink-y').value='';byId('probe').value=0;
+  graphView();updateProbe();
+}
+function selectModel(){
+  model=models[byId('model').value];
+  byId('current-rule').innerHTML=math('f(x)='+model.original);
+  byId('distance').value=byId('far').value=1;
+  factors();configurePoles();endDetail();signChart();mapBranch(0);
+  byId('sketch-plan').innerHTML=byId('final-plan').innerHTML=plan();
+  resetGraph();
+}
+function selectStage(index,scroll=true){
+  stage=index;
+  document.querySelectorAll('.stage').forEach((el,i)=>el.hidden=i!==index);
+  document.querySelectorAll('[data-step]').forEach((button,i)=>{
+    button.classList.toggle('active',i===index);
+    if(i===index)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');
+  });
+  byId('prev').disabled=index===0;byId('next').disabled=index===5;
+  byId('progress').innerHTML='Section '+math(index+1)+' of '+math(6);
+  if(scroll)document.querySelector('.function-bar').scrollIntoView({block:'start'});
+}
+document.querySelectorAll('[data-step],[data-jump]').forEach(b=>b.onclick=()=>selectStage(Number(b.dataset.step??b.dataset.jump)));
+byId('prev').onclick=()=>selectStage(stage-1);byId('next').onclick=()=>selectStage(stage+1);
+byId('distance').oninput=poleDetail;byId('far').oninput=endDetail;byId('pole').onchange=poleDetail;
+byId('model').onchange=selectModel;byId('factor').onchange=factorDetail;
+byId('check-signs').onclick=checkSigns;
+byId('sign-work').onchange=()=>{byId('sign-feedback').textContent='';};
+document.querySelectorAll('[data-question]').forEach(card=>{
+  const key=card.dataset.question, data=questions[key], feedback=card.querySelector('.feedback');
+  card.querySelector('.check').onclick=()=>{
+    const input=card.querySelector('input[type=number],input:checked');
+    if(!input||input.value===''){feedback.textContent='Enter or select an answer first.';return;}
+    const correct=Number(input.value)===data.answer;
+    feedback.className='feedback '+(correct?'ok':'wrong');
+    feedback.innerHTML=(correct?'Correct. ':'Try again. ')+data.why;
+  };
+  card.oninput=()=>{feedback.textContent='';};
+});
+document.querySelectorAll('[data-reset]').forEach(button=>button.onclick=()=>{
+  const i=Number(button.dataset.reset),section=byId('stage-'+i);
+  section.querySelectorAll('details').forEach(el=>el.open=false);
+  section.querySelectorAll('[data-question] input').forEach(el=>{if(el.type==='radio')el.checked=false;else el.value='';});
+  section.querySelectorAll('.feedback').forEach(el=>el.textContent='');
+  switch(i){
+    case 0:factors();break;
+    case 1:byId('distance').value=1;configurePoles();break;
+    case 2:byId('far').value=1;endDetail();break;
+    case 3:signChart();break;
+    case 4:mapBranch(0);break;
+    case 5:resetGraph();break;
+  }
+});
+selectModel();selectStage(0,false);
+})();
+</script></body></html>
